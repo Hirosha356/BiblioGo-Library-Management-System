@@ -20,7 +20,7 @@ Note: This project does not include backend functionality, database integration,
 * Use of images and visual elements
 * Simple navigation structure
 
-## 🏗 Frontend Structure
+## Frontend Structure
 
 * HTML is used to define the structure of the webpage
 * CSS is used for styling, layout, and responsiveness
@@ -53,7 +53,7 @@ No additional setup or installation is required.
 
 Frontend completed. Backend not implemented working on it.
 
-## 🌱 Future Enhancements
+## Future Enhancements
 
 * Add JavaScript for interactivity
 * Backend and database integration
